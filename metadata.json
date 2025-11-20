@@ -1,0 +1,5 @@
+{
+  "name": "GeoShape Analyst",
+  "description": "A professional tool to upload, parse, and visualize Shapefile (.zip) attributes, featuring AI-powered data analysis.",
+  "requestFramePermissions": []
+}
